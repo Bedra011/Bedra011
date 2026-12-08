@@ -7,9 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/barirah-almhasy"><img src="https://img.shields.io/badge/LinkedIn-F98BA9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/barirah-almhasy">
+    <img src="https://img.shields.io/badge/LinkedIn-F98BA9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://sada-network-intelligence.onrender.com">
-    <img src="https://img.shields.io/badge/Live_project-Sada-FF8F45?style=for-the-badge&labelColor=F4D77A" /></a>
+    <img src="https://img.shields.io/badge/Live_project-F4D77A?style=for-the-badge" /></a>
+  <a href="https://sada-network-intelligence.onrender.com">
+    <img src="https://img.shields.io/badge/Sada-FF8F45?style=for-the-badge" /></a>
 </p>
 
 <img src="./divider.svg" width="100%" />
