@@ -23,7 +23,7 @@
 
 I'm a Computer Science student at **Najran University** (2024–2028), working where **AI, data, and design** meet. I like turning ideas into working demos, and explaining technology so anyone can understand it.
 
-I'm also a **graphic & UI/UX designer**: I lead the design team of the Cultural & Arts Club and design for Tuwaiq Club at Najran University. See my work in the [portfolio](https://bedra011.github.io/Portfolio-Barirah/#design).
+I'm also a **graphic & UI/UX designer**: I lead the Design Committee of Tuwaiq Club (affiliated with Tuwaiq Academy) and the design team of the Cultural & Arts Club at Najran University. See my work in the [portfolio](https://bedra011.github.io/Portfolio-Barirah/#design).
 
 ### ✿ Featured projects
 
@@ -58,6 +58,7 @@ I'm also a **graphic & UI/UX designer**: I lead the design team of the Cultural 
 - 🛡️ Cybersecurity session presenter: Social Engineering in Hacking, 50+ attendees
 - 🤖 AI awareness mentor for 150+ students (100 volunteer hours); led an AI & mental health booth
 - 🎓 Certified: Introduction to Modern AI (Cisco)
+- 🎨 Design Committee Lead, Tuwaiq Club (Tuwaiq Academy) at Najran University
 - 🎭 Deputy Leader of the Cultural Club and Design Team Leader
 - ♟️ 1st place in university chess
 
