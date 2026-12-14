@@ -39,9 +39,9 @@ I'm also a **graphic & UI/UX designer**: I lead the Design Committee of Tuwaiq C
 ### ✿ Design work
 
 <p align="center">
-  <a href="https://bedra011.github.io/Portfolio-Barirah/#design"><img src="https://raw.githubusercontent.com/Bedra011/Portfolio-Barirah/main/designs/digicraft-countdown.jpg" width="32%" alt="DigiCraft campaign" /></a>
-  <a href="https://bedra011.github.io/Portfolio-Barirah/#design"><img src="https://raw.githubusercontent.com/Bedra011/Portfolio-Barirah/main/designs/replit-hackathon.jpg" width="32%" alt="Replit hackathon" /></a>
-  <a href="https://bedra011.github.io/Portfolio-Barirah/#design"><img src="https://raw.githubusercontent.com/Bedra011/Portfolio-Barirah/main/designs/marathon-app.jpg" width="32%" alt="Marathon app deck" /></a>
+  <a href="https://bedra011.github.io/Portfolio-Barirah/#design"><img src="https://raw.githubusercontent.com/Bedra011/Portfolio-Barirah/main/designs/salik-poster.jpg" width="32%" alt="Salik poster, SAIF 2026 gold project" /></a>
+  <a href="https://bedra011.github.io/Portfolio-Barirah/#design"><img src="https://raw.githubusercontent.com/Bedra011/Portfolio-Barirah/main/designs/ai-right-idea.jpg" width="32%" alt="AI talk poster, Tuwaiq Club" /></a>
+  <a href="https://bedra011.github.io/Portfolio-Barirah/#design"><img src="https://raw.githubusercontent.com/Bedra011/Portfolio-Barirah/main/designs/digicraft-play-run.jpg" width="32%" alt="DigiCraft Play Run poster" /></a>
 </p>
 
 ### ✿ Tech I use
